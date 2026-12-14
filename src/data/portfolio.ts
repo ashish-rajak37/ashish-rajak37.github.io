@@ -18,8 +18,8 @@ export const profile = {
   },
   heroMeta: ['Full-Stack Developer', 'React & JavaScript', 'Responsive Web', 'Open to Collaboration'],
   portrait: {
-    src: '/assets/linkedin-profile.png',
-    srcSet: '/assets/linkedin-profile.png',
+    src: '/assets/ashish.jpeg',
+    srcSet: '/assets/ashish.jpeg',
     alt: 'Ashish Rajak',
   },
   interests: ['Responsive Interfaces', 'Modern Web Experiences', 'Clean Code'],
