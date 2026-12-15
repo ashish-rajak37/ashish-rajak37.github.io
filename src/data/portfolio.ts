@@ -148,6 +148,14 @@ export const certifications: Certification[] = [
     date: 'November 27, 2026',
     detail: 'Certificate of Appreciation for participating in the ARGHYA Capture The Flag competition.',
   },
+  {
+    issuer: 'Intel Technology India / Skill India Digital Hub',
+    name: 'Intel AI Training Program',
+    link: '/assets/certificates/intel-skill-india.jpg',
+    image: '/assets/certificates/intel-skill-india.jpg',
+    date: 'December 2026',
+    detail: 'Certificate of completion for Intel AI training program via Skill India Digital Hub.',
+  },
 ];
 
 export type Skill = { name: string; mono: string; note?: string };
