@@ -86,8 +86,19 @@ export default function Achievements() {
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: Math.min(i, 6) * 0.04, ease: EASE }}
               >
-                <div className="aspect-[4/3] overflow-hidden border-b border-white/10 bg-white">
-                  <img src={c.image} alt={`${c.name} certificate`} className="h-full w-full object-contain transition duration-500 group-hover:scale-[1.03]" loading="lazy" />
+                <div className="aspect-[4/3] overflow-hidden border-b border-white/10 bg-white flex items-center justify-center">
+                  {c.image.endsWith('.pdf') ? (
+                    <a href={c.link} target="_blank" rel="noreferrer" className="flex flex-col items-center justify-center gap-3 h-full w-full p-6 text-center transition hover:bg-white/5">
+                      <svg className="h-16 w-16 text-crimson-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6" />
+                      </svg>
+                      <span className="text-sm font-semibold text-bone">PDF Certificate</span>
+                      <span className="text-xs text-mist">Click to view</span>
+                    </a>
+                  ) : (
+                    <img src={c.image} alt={`${c.name} certificate`} className="h-full w-full object-contain transition duration-500 group-hover:scale-[1.03]" loading="lazy" />
+                  )}
                 </div>
                 <div className="flex flex-1 flex-col p-4">
                   <div className="flex items-center justify-between gap-3">

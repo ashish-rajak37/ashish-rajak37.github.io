@@ -156,6 +156,22 @@ export const certifications: Certification[] = [
     date: 'December 2026',
     detail: 'Certificate of completion for Intel AI training program via Skill India Digital Hub.',
   },
+  {
+    issuer: 'Coursera',
+    name: 'Introduction to Image Generation',
+    link: '/assets/certificates/11508501_Introduction_to_Image_Generation_11168031.pdf',
+    image: '/assets/certificates/11508501_Introduction_to_Image_Generation_11168031.pdf',
+    date: 'December 2026',
+    detail: 'Certificate of completion for Introduction to Image Generation course.',
+  },
+  {
+    issuer: 'Coursera',
+    name: 'Introduction to Artificial Intelligence',
+    link: '/assets/certificates/11508501_Introduction_to_Artificial_Intelligence_11168167.pdf',
+    image: '/assets/certificates/11508501_Introduction_to_Artificial_Intelligence_11168167.pdf',
+    date: 'December 2026',
+    detail: 'Certificate of completion for Introduction to Artificial Intelligence course.',
+  },
 ];
 
 export type Skill = { name: string; mono: string; note?: string };
